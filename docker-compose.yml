@@ -1,0 +1,31 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: payments-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: companymoney
+    ports:
+      - "5439:5432"  # host:container
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d companymoney || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .                       # 👈 raíz del repo
+      dockerfile: ./Api/Api/Dockerfile # 👈 ruta al Dockerfile
+    container_name: payments-api
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ConnectionStrings__BancoDB: "Host=postgres;Port=5432;Database=companymoney;Username=postgres;Password=postgres"
+      ASPNETCORE_ENVIRONMENT: "Development"
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

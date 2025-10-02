@@ -1,0 +1,15 @@
+H:\Proyectos\cSharp\test\Api\Core\bin\Debug\net8.0\Core.deps.json
+H:\Proyectos\cSharp\test\Api\Core\bin\Debug\net8.0\Core.dll
+H:\Proyectos\cSharp\test\Api\Core\bin\Debug\net8.0\Core.pdb
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.dll
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\refint\Core.dll
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.pdb
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\ref\Core.dll
+H:\Proyectos\cSharp\test\Api\Core\bin\Debug\net8.0\Core.runtimeconfig.json
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.sourcelink.json
+H:\Proyectos\cSharp\test\Api\Core\obj\Debug\net8.0\Core.genruntimeconfig.cache

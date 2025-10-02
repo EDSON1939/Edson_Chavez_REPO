@@ -1,0 +1,34 @@
+[
+  {
+    "ContainingType": "Api.Controllers.BancoController",
+    "Method": "PaymentGet",
+    "RelativePath": "api/Banco/payments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "customerId",
+        "Type": "System.Guid",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api.Controllers.BancoController",
+    "Method": "PaymentRegister",
+    "RelativePath": "api/Banco/payments",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Api_Bi.Dtos.PaymentRegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

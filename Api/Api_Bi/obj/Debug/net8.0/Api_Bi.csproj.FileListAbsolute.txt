@@ -1,0 +1,16 @@
+H:\Proyectos\cSharp\test\Api\Api_Bi\bin\Debug\net8.0\Api_Bi.deps.json
+H:\Proyectos\cSharp\test\Api\Api_Bi\bin\Debug\net8.0\Api_Bi.dll
+H:\Proyectos\cSharp\test\Api\Api_Bi\bin\Debug\net8.0\Api_Bi.pdb
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.GeneratedMSBuildEditorConfig.editorconfig
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.AssemblyInfoInputs.cache
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.AssemblyInfo.cs
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.csproj.CoreCompileInputs.cache
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.dll
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\refint\Api_Bi.dll
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.pdb
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\ref\Api_Bi.dll
+H:\Proyectos\cSharp\test\Api\Api_Bi\bin\Debug\net8.0\Core.dll
+H:\Proyectos\cSharp\test\Api\Api_Bi\bin\Debug\net8.0\Core.pdb
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.csproj.AssemblyReference.cache
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.csproj.Up2Date
+H:\Proyectos\cSharp\test\Api\Api_Bi\obj\Debug\net8.0\Api_Bi.sourcelink.json
